@@ -1,0 +1,5 @@
+{
+  "name": "Bayi Bölge Yönetimi",
+  "description": "Türkiye genelindeki iller ve ilçeler bazında bayi yetki alanlarını tanımlama, kaydetme ve analiz etme platformu.",
+  "requestFramePermissions": []
+}
